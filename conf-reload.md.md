@@ -6,7 +6,7 @@
 ---|---|---|---|
 2019-10-22|1.0|添加|惠安雷|
 
-- [配置生成工具](##markdown-header-_1)
+- [配置生成工具](#user-content-)
     - [工具集](#markdown-header-_2)
     - [配置生成](##markdown-header-_3)
     - [build_conf.sh](#markdown-header-build_confsh)
@@ -14,7 +14,7 @@
 - [热更新思路](#markdown-header-_4)
 - [实现](#)
 
-## 配置生成工具
+## 配置生成工具(conf_tool)
 
 ### 工具集
 
