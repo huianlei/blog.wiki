@@ -4,4 +4,4 @@ Blog Wiki
 ---|---|---|
 2019-11-01|1.0|Lay|
 
-- [实例1](/conf-reload.md)
+- [实例1](huianlei/blog/wiki/conf-reload.md)
