@@ -1,1 +1,1 @@
-Welcome to the blog wiki!
+- [实例1][#home/s1.md]
